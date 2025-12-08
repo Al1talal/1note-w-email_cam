@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">mynotesapp</string>
+    <string name="titleText">\" \"</string>
+    <string name="titleInput">\" \"</string>
+    <string name="contentInput">\" \"</string>
+    <string name="locationText">\" \"</string>
+    <string name="saveButton">\" \"</string>
+    <string name="notesListView">\" \"</string>
+    <string name="deleteButton">\" \"</string>
+</resources>
